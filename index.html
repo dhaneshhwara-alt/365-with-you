@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>365 With You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <main class="hero" id="home">
+
+<audio id="background-music" loop>
+    <source src="Music/our-song.mp3" type="audio/mpeg">
+</audio>        
+
+<!-- STAGE 1: WELCOME POP-UP -->
+<div class="intro-overlay" id="intro-overlay">
+
+    <div class="intro-card">
+
+        <p class="intro-eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+        <h2>For my Irma ♡</h2>
+
+        <div class="intro-divider"></div>
+
+        <p class="intro-message">
+            365 days, countless memories.
+        </p>
+
+        <p class="intro-description">
+            I've made something special for you.
+            Take a moment, and let's go back to
+            where our story began.
+        </p>
+
+        <button class="intro-button" id="intro-button">
+            Open your surprise ♡
+        </button>
+
+        <p class="intro-footer">
+            MADE WITH LOVE · 27.12.2026
+        </p>
+
+    </div>
+</div>
+
+
+<nav class="site-nav">
+    <div class="logo">for us ♡</div>
+
+    <div class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#our-story">US</a>
+        <a href="#letter">LETTER</a>
+        <a href="#reasons">LITTLE THINGS</a>
+        <a href="#memories">MEMORIES</a>
+    </div>
+</nav>
+
+<div class="welcome-card">
+
+    <div class="hero-date">
+        <span>●</span> 27 · 12 · OUR FIRST ANNIVERSARY
+    </div>
+
+    <p class="hero-eyebrow">
+        A LITTLE ANNIVERSARY FILM, MADE JUST FOR YOU
+    </p>
+
+    <h1 class="hero-title">
+        365 With You,
+        <span>Irma ♡</span>
+    </h1>
+
+    <p class="hero-description">
+        For the person who somehow makes ordinary days
+        feel softer, warmer, and a little more beautiful.
+    </p>
+
+    <div class="hero-actions">
+        <a href="javascript:void(0)" class="open-button">
+            Read your letter <span>↘</span>
+        </a>
+
+        <p class="sound-note">
+            ♫ TURN THE SOUND ON FOR THE FULL EXPERIENCE
+        </p>
+    </div>
+
+    <div class="scroll-note">
+        SCROLL SLOWLY
+        <span></span>
+        THERE IS SOMETHING WAITING BELOW
+    </div>
+
+</div>
+
+
+</main>
+<!-- BACKGROUND MUSIC VOLUME -->
+<div class="music-volume-widget">
+
+    <button id="music-volume-toggle" title="Music volume">
+        ♫
+    </button>
+
+    <div class="music-volume-popup" id="music-volume-popup">
+        <span>♫ MUSIC VOLUME</span>
+
+        <input
+            type="range"
+            id="music-volume-slider"
+            min="0"
+            max="1"
+            step="0.01"
+            value="0.5"
+        >
+
+    </div>
+
+</div>
+   
+<!-- LETTER SECTION -->
+<section class="letter-section" id="letter">
+
+    <div class="letter-top">
+        <span>02 / LETTER</span>
+        <span>read this one slowly</span>
+    </div>
+
+    <div class="letter-layout">
+
+        <!-- LEFT SIDE -->
+        <div class="letter-heading">
+            <p>A HANDWRITTEN THOUGHT</p>
+            <h2>Dear <span>Irma,</span></h2>
+            <div class="letter-heart">♡</div>
+        </div>
+
+        <!-- CENTER LETTER -->
+        <div class="letter-paper">
+
+            <p>
+                My dearest Irma,
+            </p>
+
+            <p>
+                One year. 365 days. And somehow, there are still
+                so many little moments with you that I wish I
+                could experience all over again.
+            </p>
+
+            <p>
+                Thank you for being part of my days, for the
+                laughter, the memories, the ordinary moments,
+                and everything in between.
+            </p>
+
+            <p>
+                I know we are not perfect, and our story has
+                its own ups and downs. But I'm grateful for
+                every chapter we've shared.
+            </p>
+
+            <p>
+                Here's to more little adventures, more memories,
+                and more days of choosing each other.
+            </p>
+
+            <p>
+                Happy first anniversary, my love.
+            </p>
+
+            <div class="letter-signature">
+                with love, always <span>♡</span>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE PHOTO -->
+        <div class="letter-photo">
+            <div class="letter-photo-frame">
+                <img src="images/01-Our-First-Moments/memory-01.jpg"
+                     alt="Our memory">
+            </div>
+            <p>a piece of today<br>to keep forever</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+</section>
+
+<!-- REASONS SECTION -->
+<section class="reasons-section" id="reasons">
+
+    <div class="reasons-container">
+
+        <!-- LEFT SIDE -->
+        <div class="reasons-intro">
+            <p class="reasons-label">03 / LITTLE THINGS</p>
+
+            <h2>
+                Why you,
+                <span>you ask?</span>
+            </h2>
+
+            <p class="reasons-description">
+                I could probably make this list way too long.
+                But here's a few little reasons why it's always you.
+            </p>
+
+            <p class="reasons-note">
+                just a little reminder, cayang ♡
+            </p>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="reason-card">
+
+            <div class="reason-top">
+                <span>REASON</span>
+                <span id="reason-number">01 / 06</span>
+            </div>
+
+            <div class="reason-content" id="reason-content">
+                Because I love seeing your random side, hihi.
+            </div>
+
+            <div class="reason-bottom">
+                <span>MADE WITH LOVE ♡</span>
+
+                <button id="next-reason">
+                    GIVE ME ANOTHER REASON ↗
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VOICE NOTE SECTION -->
+<section class="voice-section" id="voice">
+
+    <div class="voice-container">
+
+        <!-- LEFT SIDE -->
+        <div class="voice-intro">
+
+            <div class="voice-heading">
+                <span>04 / VOICE NOTE</span>
+                <span>something you can hear, not just read</span>
+            </div>
+
+            <h2>
+                Close your eyes
+                <span>for a second.</span>
+            </h2>
+
+            <p>
+                 hehehe, kecilin dulu volumenya ya bibip ♡
+            </p>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="voice-card">
+
+            <div class="voice-heart">♡</div>
+
+            <div class="voice-player">
+
+                <p>A LITTLE MESSAGE FOR YOU</p>
+
+                <audio id="voice-audio">
+                    <source src="Audio/voice-note.mp3" type="audio/mpeg">
+                </audio>
+
+                <div class="voice-wave" id="voice-wave">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+</div>
+
+                <div class="voice-controls">
+                    <button id="voice-play">▶</button>
+                    <span id="voice-status">play voice note</span>
+                    <span id="voice-time">00:00</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OUR LITTLE MOVIE SECTION -->
+<section class="movie-section" id="movie">
+
+    <div class="movie-container">
+
+        <div class="movie-heading">
+            <span>05 / OUR LITTLE MOVIE</span>
+            <span>a collection of us ♡</span>
+        </div>
+
+        <h2>
+            A little movie
+            <span>of us.</span>
+        </h2>
+
+        <p class="movie-description">
+            Little moments, familiar smiles, and memories
+            I wish I could keep playing forever.
+        </p>
+
+        <!-- VIDEO FRAME -->
+        <div class="movie-frame">
+
+            <video
+                class="our-movie"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata">
+
+                <source src="Videos/our-moments.mp4" type="video/mp4">
+
+                Your browser does not support this video.
+
+            </video>
+
+        </div>
+
+        <!-- LITTLE LOVE NOTE -->
+        
+<div class="movie-love-note">
+
+    <p class="love-note-label">A LITTLE LOVE NOTE</p>
+
+    <div class="love-note-layout">
+
+        <div class="love-lyrics">
+            <p>Engkau dan aku akan selalu menyatu</p>
+            <p>Takkan pernah tergantikan</p>
+            <p>Kisah kita 'kan tetap abadi</p>
+        </div>
+
+        <div class="love-photo-frame">
+           <a
+    href="images/Background.Jpg/01-Our-First-Moments.png"
+    target="_blank"
+    rel="noopener"
+>
+    <img
+        src="images/Background.Jpg/01-Our-First-Moments.png"
+        alt="Our favourite moment"
+    >
+</a>
+            <span>my favourite person ♡</span>
+        </div>
+
+    </div>
+
+    <p class="love-note-closing">
+        365 days with you, and many more to come.
+    </p>
+
+</div>
+
+
+</section>
+<!-- FINAL PAGE - SPOTIFY -->
+<section class="final-section" id="final">
+<!-- FINAL ANNIVERSARY WISH -->
+<div class="final-wish">
+
+    <p class="final-label">ONE YEAR DOWN</p>
+
+    <div class="final-heart">♡</div>
+
+    <h2>
+        And so,
+        <span>our story goes on.</span>
+    </h2>
+
+</div>
+    <div class="spotify-card">
+
+        <div class="spotify-heading">
+            <span class="spotify-icon">♫</span>
+
+            <div>
+                <h3>OUR LITTLE SOUNDTRACK</h3>
+                <p>press play & enjoy the moment</p>
+            </div>
+        </div>
+
+        <iframe
+            style="border-radius:12px"
+            src="https://open.spotify.com/embed/playlist/1zpduiV1tAQTcRxfThMXkr?utm_source=generator"
+            width="100%"
+            height="352"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL ANNIVERSARY SURPRISE -->
+<div class="gift-surprise">
+
+    <p class="gift-label">AND NOW... ONE LAST SURPRISE</p>
+
+    <button class="gift-button" id="gift-button"
+        aria-label="Open your anniversary surprise">
+
+        <span class="gift-illustration">
+            <span class="gift-lid"></span>
+            <span class="gift-box">
+                <span class="gift-ribbon"></span>
+            </span>
+            <span class="gift-bow gift-bow-left"></span>
+            <span class="gift-bow gift-bow-right"></span>
+        </span>
+
+        <span class="gift-caption">
+            open this when you're ready ♡
+        </span>
+
+    </button>
+
+    <div class="secret-card" id="secret-card">
+
+        <p class="secret-label">SECRET MESSAGE UNLOCKED</p>
+
+        <div class="secret-heart">♡</div>
+
+        <h2>
+            You deserve
+            <span>beautiful things.</span>
+        </h2>
+
+        <p class="secret-message">
+            Check out your back seat...
+            There's something waiting for you. ♡
+        </p>
+
+        <h3>Happy Anniversary, Irma. ♡</h3>
+
+        <p class="secret-footer">
+            KEEP THIS LITTLE CORNER OF THE INTERNET FOREVER ♡
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<script>
+const music = document.getElementById("background-music");
+const openButton = document.querySelector(".open-button");
+const hero = document.querySelector(".welcome-card");
+const musicLabel = document.getElementById("music-label");
+
+openButton.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    // Start the music
+    music.volume = 0.5;
+
+    music.play().then(function() {
+        document.querySelector(".sound-note").textContent = "♫ MUSIC IS PLAYING";
+    }).catch(function(error) {
+        console.log("Music error:", error);
+    });
+
+    // Start fading immediately
+    hero.classList.add("fade-out");
+
+});
+
+
+// STAGE 1 TO STAGE 2 TRANSITION
+
+const introButton = document.getElementById("intro-button");
+const introOverlay = document.getElementById("intro-overlay");
+
+introButton.addEventListener("click", function() {
+
+    // Start background music
+    music.volume = 0.5;
+
+    music.play().catch(function(error) {
+        console.log("Music error:", error);
+    });
+
+    // Fade out the welcome card
+    introOverlay.classList.add("is-hidden");
+
+});
+// REASONS GENERATOR
+
+const reasonsList = [
+    "Because I love seeing your random side, hihi.",
+    "Because no matter how tiring my day is, somehow I still wanna tell you everything :-)",
+    "Because out of all the people I could've met, somehow miracle of Ibu I got to meet you. And I'm really glad I did.",
+    'Because you know the "when and where" to correct me, you know me so well cayang.',
+    "Because you're the one I could trust the most :)",
+    "Because you are the one and only motivation I have right now."
+];
+
+let reasonIndex = 0;
+
+const nextReasonButton = document.getElementById("next-reason");
+const reasonText = document.getElementById("reason-content");
+const reasonCounter = document.getElementById("reason-number");
+
+nextReasonButton.addEventListener("click", function () {
+
+    reasonText.classList.add("is-changing");
+
+    setTimeout(function () {
+
+        reasonIndex = (reasonIndex + 1) % reasonsList.length;
+
+        reasonText.textContent = reasonsList[reasonIndex];
+
+        reasonCounter.textContent =
+            String(reasonIndex + 1).padStart(2, "0") +
+            " / " +
+            String(reasonsList.length).padStart(2, "0");
+
+        reasonText.classList.remove("is-changing");
+
+    }, 250);
+
+});
+
+// VOICE NOTE PLAYER
+
+const voiceAudio = document.getElementById("voice-audio");
+const voicePlay = document.getElementById("voice-play");
+const voiceStatus = document.getElementById("voice-status");
+const voiceTime = document.getElementById("voice-time");
+
+function formatVoiceTime(seconds) {
+    const minutes = Math.floor(seconds / 60);
+    const remainingSeconds = Math.floor(seconds % 60);
+
+    return String(minutes).padStart(2, "0") + ":" +
+           String(remainingSeconds).padStart(2, "0");
+}
+
+voicePlay.addEventListener("click", function () {
+
+    if (voiceAudio.paused) {
+        voiceAudio.play();
+    } else {
+        voiceAudio.pause();
+    }
+
+});
+
+const voiceWave = document.getElementById("voice-wave");
+
+voiceAudio.addEventListener("play", function () {
+    voicePlay.textContent = "Ⅱ";
+    voiceStatus.textContent = "playing your message...";
+    voiceWave.classList.add("playing");
+});
+
+voiceAudio.addEventListener("pause", function () {
+    voicePlay.textContent = "▶";
+    voiceStatus.textContent = "play voice note";
+    voiceWave.classList.remove("playing");
+});
+
+voiceAudio.addEventListener("timeupdate", function () {
+    voiceTime.textContent = formatVoiceTime(voiceAudio.currentTime);
+});
+
+voiceAudio.addEventListener("loadedmetadata", function () {
+    voiceTime.textContent = formatVoiceTime(voiceAudio.duration);
+});
+
+voiceAudio.addEventListener("ended", function () {
+    voicePlay.textContent = "▶";
+    voiceStatus.textContent = "play voice note";
+    voiceTime.textContent = formatVoiceTime(voiceAudio.duration);
+});
+// BACKGROUND MUSIC VOLUME CONTROL
+
+const volumeToggle = document.getElementById("music-volume-toggle");
+const volumePopup = document.getElementById("music-volume-popup");
+const volumeSlider = document.getElementById("music-volume-slider");
+
+volumeToggle.addEventListener("click", function () {
+    volumePopup.classList.toggle("show");
+});
+
+volumeSlider.addEventListener("input", function () {
+    music.volume = Number(this.value);
+});
+
+// SCROLL REVEAL EFFECT
+
+const revealElements = document.querySelectorAll(
+    ".welcome-card, section h2, section h3, section p, " +
+    "section img, section .letter-paper, section .letter-photo, " +
+    "section .reason-card, section .reasons-intro, " +
+    "section .voice-card, section .movie-frame, " +
+    "section .movie-love-note"
+);
+
+const revealObserver = new IntersectionObserver(
+    function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    },
+    {
+        threshold: 0.15,
+        rootMargin: "0px 0px -40px 0px"
+    }
+);
+
+revealElements.forEach(function(element, index) {
+    element.classList.add("reveal-on-scroll");
+    element.style.transitionDelay = (index % 4) * 100 + "ms";
+    revealObserver.observe(element);
+});
+// ANNIVERSARY GIFT INTERACTION
+
+const giftButton = document.getElementById("gift-button");
+const secretCard = document.getElementById("secret-card");
+const giftSurprise = document.querySelector(".gift-surprise");
+
+if (giftButton && secretCard) {
+
+    giftButton.addEventListener("click", function () {
+
+        if (giftButton.classList.contains("is-open")) return;
+
+        giftButton.classList.add("is-open");
+giftButton.disabled = true;
+
+/* Start gift ribbon animation */
+giftSurprise.classList.add("is-opening");
+
+        const caption = giftButton.querySelector(".gift-caption");
+
+        if (caption) {
+            caption.textContent = "a little something for you ♡";
+        }
+
+        secretCard.classList.add("is-open");
+
+        setTimeout(function () {
+            secretCard.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }, 500);
+
+    });
+
+}
+</script>
+
+</body>
+
+
+</html>
